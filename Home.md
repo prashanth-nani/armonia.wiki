@@ -18,7 +18,8 @@ This page consists of the current status of the project.
 ### To be implemented
 
 - Playlists
-- Other controls (Previous, next, repeat, shuffle)
+- ~~Other controls (Previous, next, repeat, shuffle)~~
+- Implement repeat and volume
 - Settings
 - ~~Sort by~~
 - ~~Auto detect new music files on app restart~~
