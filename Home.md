@@ -1,4 +1,4 @@
-Welcome to the armonia wiki!
+Welcome to the Armonia wiki!
 
 This page consists of the current status of the project.
 
