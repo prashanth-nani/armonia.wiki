@@ -18,7 +18,7 @@ This page consists of the current status of the project.
 - Playlists
 - Other controls (Previous, next, repeat, shuffle)
 - Settings
-- Sort by
+- ~~Sort by~~
 - ~~Auto detect new music files on app restart~~
 - Search
 - Remaining sections on the sidebar
